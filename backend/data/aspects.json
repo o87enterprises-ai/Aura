@@ -1,0 +1,38 @@
+{
+  "Conjunction": {
+    "nature": "intense, blended",
+    "keywords": "fusion, emphasis, concentration, unification"
+  },
+  "Sextile": {
+    "nature": "harmonious, opportunity",
+    "keywords": "flow, talent, ease, support, cooperation"
+  },
+  "Square": {
+    "nature": "challenging, dynamic",
+    "keywords": "tension, conflict, growth through friction, obstacles"
+  },
+  "Trine": {
+    "nature": "harmonious, flowing",
+    "keywords": "talent, luck, natural ability, ease, grace"
+  },
+  "Opposition": {
+    "nature": "polarizing, awareness",
+    "keywords": "balance, projection, partnership, tension, complementarity"
+  },
+  "Quincunx": {
+    "nature": "adjustment, irritation",
+    "keywords": "incongruity, realignment, health, service, compromise"
+  },
+  "Semi-sextile": {
+    "nature": "subtle, growth",
+    "keywords": "potential, minor friction, gradual development"
+  },
+  "Semi-square": {
+    "nature": "irritating, minor friction",
+    "keywords": "discomfort, minor tension, incentive to act"
+  },
+  "Sesquiquadrate": {
+    "nature": "frustrating, stressful",
+    "keywords": "obsession, crisis, compulsive behavior"
+  }
+}

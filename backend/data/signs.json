@@ -1,0 +1,74 @@
+{
+  "aries": {
+    "element": "fire",
+    "quality": "cardinal",
+    "ruler": "Mars",
+    "keywords": "assertive, impulsive, pioneer, courageous, competitive"
+  },
+  "taurus": {
+    "element": "earth",
+    "quality": "fixed",
+    "ruler": "Venus",
+    "keywords": "stable, sensual, stubborn, patient, reliable"
+  },
+  "gemini": {
+    "element": "air",
+    "quality": "mutable",
+    "ruler": "Mercury",
+    "keywords": "curious, adaptable, communicative, witty, restless"
+  },
+  "cancer": {
+    "element": "water",
+    "quality": "cardinal",
+    "ruler": "Moon",
+    "keywords": "nurturing, emotional, protective, intuitive, moody"
+  },
+  "leo": {
+    "element": "fire",
+    "quality": "fixed",
+    "ruler": "Sun",
+    "keywords": "creative, proud, generous, dramatic, confident"
+  },
+  "virgo": {
+    "element": "earth",
+    "quality": "mutable",
+    "ruler": "Mercury",
+    "keywords": "analytical, practical, detail-oriented, modest, health-conscious"
+  },
+  "libra": {
+    "element": "air",
+    "quality": "cardinal",
+    "ruler": "Venus",
+    "keywords": "diplomatic, charming, fair, indecisive, partnership-oriented"
+  },
+  "scorpio": {
+    "element": "water",
+    "quality": "fixed",
+    "ruler": "Pluto",
+    "keywords": "intense, passionate, secretive, transformative, powerful"
+  },
+  "sagittarius": {
+    "element": "fire",
+    "quality": "mutable",
+    "ruler": "Jupiter",
+    "keywords": "adventurous, optimistic, philosophical, blunt, freedom-loving"
+  },
+  "capricorn": {
+    "element": "earth",
+    "quality": "cardinal",
+    "ruler": "Saturn",
+    "keywords": "ambitious, disciplined, responsible, cautious, traditional"
+  },
+  "aquarius": {
+    "element": "air",
+    "quality": "fixed",
+    "ruler": "Uranus",
+    "keywords": "innovative, humanitarian, detached, unconventional, intellectual"
+  },
+  "pisces": {
+    "element": "water",
+    "quality": "mutable",
+    "ruler": "Neptune",
+    "keywords": "compassionate, artistic, intuitive, escapist, dreamy"
+  }
+}

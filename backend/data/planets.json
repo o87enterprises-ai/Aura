@@ -1,0 +1,32 @@
+{
+  "Sun": {
+    "keywords": "ego, vitality, core self, conscious will, life purpose"
+  },
+  "Moon": {
+    "keywords": "emotions, instincts, habits, subconscious, nurturing"
+  },
+  "Mercury": {
+    "keywords": "communication, intellect, reasoning, perception, expression"
+  },
+  "Venus": {
+    "keywords": "love, beauty, values, pleasure, harmony, relationships"
+  },
+  "Mars": {
+    "keywords": "action, desire, aggression, courage, drive, ambition"
+  },
+  "Jupiter": {
+    "keywords": "expansion, luck, optimism, growth, wisdom, abundance"
+  },
+  "Saturn": {
+    "keywords": "discipline, responsibility, structure, limitations, maturity"
+  },
+  "Uranus": {
+    "keywords": "innovation, change, rebellion, originality, sudden events"
+  },
+  "Neptune": {
+    "keywords": "illusion, spirituality, dreams, compassion, confusion"
+  },
+  "Pluto": {
+    "keywords": "transformation, power, rebirth, intensity, the unconscious"
+  }
+}
